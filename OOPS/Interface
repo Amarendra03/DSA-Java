@@ -1,0 +1,23 @@
+package OOPS;
+
+public class Interface {
+    static void main() {
+        Queen q = new Queen();
+        q.moves();
+
+
+    }
+}
+interface Chessplayer{
+    void moves();
+}
+class Queen implements Chessplayer{
+     public void moves(){
+        System.out.println("up,down,left ,right, diagonally ");
+    }
+}
+class rook implements Chessplayer{
+    public void moves(){
+        System.out.println("up,down,left,right ");
+    }
+}
